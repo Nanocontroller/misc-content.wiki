@@ -7,6 +7,7 @@ https://svs.gsfc.nasa.gov/prepub/abg/eic_aq_header/date-time.html?s=120
 ## Fleet
 
 ## Image of the day
+https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_iod/
 
 --------
 
