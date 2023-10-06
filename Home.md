@@ -1,13 +1,17 @@
 Welcome to the misc-content wiki!
-# Dashboard Climate Vital Signs
+# Dashboard Earth Now
 
 ## Parent clock
 https://svs.gsfc.nasa.gov/prepub/abg/eic_aq_header/date-time.html?s=120
 
 ## Fleet
+https://eyes.nasa.gov/apps/earth/#/?hideUI=true
 
 ## Image of the day
 https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_iod/
+
+## Climate Vital Sign
+https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_cvs/
 
 --------
 
