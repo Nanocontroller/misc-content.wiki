@@ -2,7 +2,7 @@
 
 ## Common elements:
 
-1. Climate Vital Signs
+1. Climate Vital Signs [3360 x 520 px]
 https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_cvs/?filter=arctic_sea_ice_minimum_extent&show_title=false
 
 ___
@@ -29,6 +29,7 @@ ___
 * MC_stage3_SVS5060_global_temperature_anomaly_1920x1080_cvs.mp4
 * **MC_stage3_SVS5137_global_temperature_seasons_record_3840x2160_cvs.mp4**
 * MR_stage34_SVS5030_arctic_ice_minimum_1920x1080_cvs.mp4 [60 seconds]
+* https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_cvs/?filter=arctic_sea_ice_minimum_extent&show_title=false [480w x 260 h]
 ___
 
 ## Stage 4
