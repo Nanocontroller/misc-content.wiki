@@ -54,7 +54,8 @@ https://worldview.earthdata.nasa.gov/?v=-181.74360912131363,-98.53068072538338,1
 3. Land surface temperature
 https://worldview.earthdata.nasa.gov/?v=-181.74360912131363,-98.53068072538338,182.80846643543055,106.52986177528524&df=true&kiosk=true&eic=si&l=Coastlines_15m,MODIS_Aqua_Land_Surface_Temp_Day,MODIS_Aqua_CorrectedReflectance_TrueColor(opacity=0.8)&lg=true&t=2023-06-11-T16%3A00%3A00Z
 
-4. Polar sea ice concentration
+4. Polar sea ice concentration:
+
 a. Arctic Animation: 
 https://worldview.earthdata.nasa.gov/?v=-4396413.146215575,-1729823.2065793183,3971808.840385124,2430074.181435728&p=arctic&df=true&kiosk=true&eic=da&l=Land_Mask,AMSRU2_Sea_Ice_Concentration_12km(palette=blue_6)&lg=true&t=2023-06-13-T18%3A22%3A39Z
 
