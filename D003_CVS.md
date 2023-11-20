@@ -18,7 +18,7 @@ ___
 ## Stage 2
 
 * Mask: D003_CVS_MP_Mask_01.png
-* [ML_stage2_SVS5024_AIRSCO2_keeling_curve_1920x1080_cvs.mp4]
+* AITS with Keeling Curve [ML_stage2_SVS5024_AIRSCO2_keeling_curve_1920x1080_cvs.mp4](https://svsdev.gsfc.nasa.gov/prepub/eleni/EIC/AIRSCO2_Keeling/AIRSCO2_KeelingCurve_1080p30.mp4)
 * **NASA Climate Spiral:** [MC_stage2_SVS5190_temperature_spiral_2160x2160_cvs.mp4](https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005190/GISTEMP_Spiral_English_degC_2160p60.mp4)
 
 
