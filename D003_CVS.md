@@ -9,8 +9,8 @@ ___
 ## Stage 1
 
 * Mask: D003_CVS_MP_Mask_01.png
-* ML_stage1_SVS5119_keeling_curve_1920x1080_cvs.mp4
-* MC_stage1_SVS5060_global_temperature_anomaly_1920x1080_cvs.mp4
+* OCO2 and Keeling Curve comparison: [ML_stage1_SVS5119_keeling_curve_1920x1080_cvs.mp4](https://svs.gsfc.nasa.gov/5119)
+* **Global Temperature Anomalies from 1880 to 2022** [MC_stage1_SVS5060_global_temperature_anomaly_1920x1080_cvs.mp4](https://svs.gsfc.nasa.gov/prepub/mark/EIC/GISTEMP_2022.mp4)
 * MR_stage12_SVS5099_polar_sea_ice_4096x2048_cvs.mp4 [60 seconds]
 
 ---
@@ -18,8 +18,12 @@ ___
 ## Stage 2
 
 * Mask: D003_CVS_MP_Mask_01.png
-* ML_stage2_SVS5024_AIRSCO2_keeling_curve_1920x1080_cvs.mp4
-* MC_stage2_SVS5057_temperature_spiral_3840x2160_cvs.mp4
+* [ML_stage2_SVS5024_AIRSCO2_keeling_curve_1920x1080_cvs.mp4]
+* **NASA Climate Spiral:** [MC_stage2_SVS5190_temperature_spiral_2160x2160_cvs.mp4](https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005190/GISTEMP_Spiral_English_degC_2160p60.mp4)
+
+
+ 
+
 
 ---
 
