@@ -63,34 +63,37 @@ https://eyes.nasa.gov/apps/earth/#/spacecraft?vitalsign=satellites&spacecraft=sc
 ----
 
 ## S3 
-0. Mask [Mask: D003_CVS_MP_Mask_03.png]
 
-1. Near Surface temperature
-MC01_stage3_GMAO_near_surface_temperature_2048x1024_en.mp4
+Mask:
+* D007_AQ_MP_Mask_03.png
 
-2. Near Surface wind speed
-MC02_stage3_GMAO_near_surface_wind_2048x1024_en.mp4
+* Green Bean Leaves: ML_stage3_CILAB_leaves_3840x2160_aq.png
 
-3. Precipitation and clouds
-MC03_stage3_GMAO_precipitation_2048x1024_en.mp4
+* 
 
-4. Relative humidity
-MC04_stage3_GMAO_relative_humidity_2048x1024_en.mp4
 
-----
 
-## S4 
 
-0. Mask [Mask: D003_CVS_MP_Mask_03.png]
 
-1. Patriculate matter (PM) 2.5
-MC01_stage4_GMAO_pm25_2048x1024_en.mp4
 
-2. Near surface Ozone (O3)
-MC02_stage4_GMAO_O3_2048x1024_en.mp4
 
-3. Carbon Monoxide (CO)
-MC03_stage4_GMAO_CO_2048x1024_en.mp4
 
-4. Nitrogen Oxides (NOx)
-MC04_stage4_GMAO_NO2_2048x1024_en.mp4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
