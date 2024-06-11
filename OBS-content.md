@@ -18,5 +18,6 @@
    3. Visualizations only
 1.2 Explore the circular interface to load content with the spinner
 
-https://grayhill.com/touch-encoder/
-
+#### Play with input devices
+1. https://grayhill.com/touch-encoder/
+2. https://www.amazon.com/gp/product/B0C14CZ2GG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
