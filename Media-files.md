@@ -1,8 +1,7 @@
 
-***
- 
-- Media/
-    - Videos/ 
+**# Media/**
+
+    ## Videos/
         - Hurricanes_M_Captions_7680x2160.awx
         - Hurricanes_M_7680x2160.awx
         - Hurricanes_LP_2160p.awx
@@ -158,8 +157,7 @@
             - GHG_LP_2160p.awx
             - GHG_LP_2160p.awx.thumb
 
-***          
-    - Beauty/
+    ## Beauty/
         - iss/
             - eic-_0000_JSC2016E096369_CordilleraBlanca_dual.jpg
             - ._eic-_0000_JSC2016E096369_CordilleraBlanca_dual.jpg
@@ -265,8 +263,7 @@
             - RP_SVS5196_DYAMOND.png
             - RP_SVS5196_DYAMOND.png.thumb
 
-***
-    - Dashboards/
+    ## Dashboards/
         - D003_CVS/
             - ._Climate.VitalSigns1.png
             - ._D003_CVS_MPLB_A_SVS_OCO2_1920x1080.mp4
@@ -1076,9 +1073,7 @@
                 - D008_S1_MP_Mask_DIS.png.thumb
         - D009_FIRE/
 
-
-***          
-   - Other/
+    ## Other/
         - lake_powell_2304p.mp4
         - lake_powell_2304p.mp4.1
         - lake_powell_2304p.mp4.thumb
@@ -1312,13 +1307,11 @@
             - Mask_BillAnders_2024.png.thumb
             - Apollo8PhotoSession_01.mp4.thumb
 
-***          
-    - Presentation_Mode/
+    ## Presentation_Mode/
         - MEATBALL_FullscreenBackgroundLooping_Clean_121120.mov
         - MEATBALL_FullscreenBackgroundLooping_Clean_121120.mov.thumb
 
-***
-    - Common/
+    ## Common/
         - SVS5191_global_temperature_wave_record_3840x2160.mp4
         - SVS5191_global_temperature_wave_record_3840x2160.mp4.thumb
         - SVS5190_temperature_spiral_2160x2160_cvs.mp4
@@ -1329,4 +1322,3 @@
         - LP_Cupola_EIC_2.mp4.thumb
         - NASA_meatball_logo_tranparency.png
         - NASA_meatball_logo_tranparency.png.thumb
-
