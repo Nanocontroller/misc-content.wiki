@@ -29,7 +29,13 @@ Dashboards
 | D002         | en             | stage1   | MainRight_Bottom | TITLE   | resXxresY  | .mp4           |
 | D002         | en             | stage1   | Left        | TITLE          | resXxresY  | .mp4           |
 | D002         | en             | stage1   | Right       | TITLE          | resXxresY  | .mp4           |
-
+|--------------|--------------|----------|-------|-------|------------|----------------|
+| D002         |              | stage2   |       | Mask  | resXxresY  | .png           |
+| D002         |              | stage3   |       | Mask  | resXxresY  | .png           |
+| D002         |              | stage4   |       | Mask  | resXxresY  | .png           |
+| D002         | ES           | stage2   |       | Mask  | resXxresY  | .png           |
+| D002         | ES           | stage3   |       | Mask  | resXxresY  | .png           |
+| D002         | ES           | stage4   |       | Mask  | resXxresY  | .png           |
 
 ---
 
