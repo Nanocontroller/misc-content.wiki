@@ -14,10 +14,24 @@ Beauty Pieces
 * TITLE_Right_resXxresY.awx
 
 Dashboards
+-------------
 
-| Dashboard N | Stage id | place | title | dimensions |
+| Dashboard ID | Abbreviation (EN, AQ, NEWS) | Stage ID | Place       | Title          | Dimensions | File Extension |
+|--------------|--------------|----------|-------------|----------------|------------|----------------|
+| D002         | en             | stage1   |             | Mask           | resXxresY  | .png           |
+| D002         | en           | stage1   |             | Mask           | resXxresY  | .png           |
+| D002         | en             | stage1   | Main_TopLeft| TITLE          | resXxresY  | .mp4           |
+| D002         | en             | stage1   | Main_TopRight| TITLE         | resXxresY  | .mp4           |
+| D002         | en             | stage1   | Main_BottomLeft | TITLE     | resXxresY  | .mp4           |
+| D002         | en             | stage1   | Main_BottomRight| TITLE     | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainLeft    | TITLE          | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainRight_Top| TITLE        | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainRight_Bottom | TITLE   | resXxresY  | .mp4           |
+| D002         | en             | stage1   | Left        | TITLE          | resXxresY  | .mp4           |
+| D002         | en             | stage1   | Right       | TITLE          | resXxresY  | .mp4           |
 
 
+---
 
 # D002 
 
