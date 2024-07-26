@@ -20,13 +20,13 @@ Dashboards
 |--------------|--------------|----------|-------------|----------------|------------|----------------|
 | D002         | en             | stage1   |             | Mask           | resXxresY  | .png           |
 | D002         | en           | stage1   |             | Mask           | resXxresY  | .png           |
-| D002         | en             | stage1   | Main_TopLeft| TITLE          | resXxresY  | .mp4           |
-| D002         | en             | stage1   | Main_TopRight| TITLE         | resXxresY  | .mp4           |
-| D002         | en             | stage1   | Main_BottomLeft | TITLE     | resXxresY  | .mp4           |
-| D002         | en             | stage1   | Main_BottomRight| TITLE     | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainTopLeft| TITLE          | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainTopRight| TITLE         | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainBottomLeft | TITLE     | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainBottomRight| TITLE     | resXxresY  | .mp4           |
 | D002         | en             | stage1   | MainLeft    | TITLE          | resXxresY  | .mp4           |
-| D002         | en             | stage1   | MainRight_Top| TITLE        | resXxresY  | .mp4           |
-| D002         | en             | stage1   | MainRight_Bottom | TITLE   | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainRightTop| TITLE        | resXxresY  | .mp4           |
+| D002         | en             | stage1   | MainRightBottom | TITLE   | resXxresY  | .mp4           |
 | D002         | en             | stage1   | Left        | TITLE          | resXxresY  | .mp4           |
 | D002         | en             | stage1   | Right       | TITLE          | resXxresY  | .mp4           |
 |--------------|--------------|----------|-------|-------|------------|----------------|
