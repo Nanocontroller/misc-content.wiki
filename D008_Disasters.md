@@ -5,13 +5,15 @@ Common elements:
 1 Timer - Clock https://svs.gsfc.nasa.gov/prepub/abg/eic_aq_header/date-time.html?s=97
 
 
-## Stage1 [Current Global View]
+## Stage1 [Current Global Disaster Monitoring]
 
 Mask: D008_MP_Mask_01.png
 
 * Main Left ML_S14 [NRT SST]
 
 * Main Center MC_S1_01 [FIRMS Global] custom url
+https://firms2.modaps.eosdis.nasa.gov/map2/#t:tsd-daily;d:7days;l:fires_all,countries,volcanoes,earth;v:kiosk;@0.0,0.0,3.0z
+
 * Main Center MC_S1_02 [GDACS] url
 * Main Center MC_S1_03 [Earthquakes] url
 * Main Center MC_S1_04 [Landslides] url
@@ -26,11 +28,16 @@ Mask: D008_MP_Mask_01.png
 * Main Left ML_S14 [NRT SST]
 
 * Main Center MC_S2_01 [FIRMS US & Canada] custom url
+
 * Main Center MC_S2_02 [NOAA Weather Service] url/image
+http://localhost/webpages/widgets/disasters-dashboard/gdacs/index.html
+
 * Main Center MC_S2_03 [NOAA Water Prediction Service] url
+
 * Main Center MC_S2_04 [NOAA Hurricane Prediction] url/image
 
 * Main Right MR_S2_01 [EO Natural Hazards RSS feed] url
+
 * Main Right MR_S2_02 [TBD]
 
 ---
