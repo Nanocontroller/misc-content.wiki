@@ -1,10 +1,11 @@
 Narrated Videos
 --------------
-
 * TITLE_Main_resXxresY.awx
 * TITLE_Main_captions_resXxresY.awx
 * TITLE_Left_resXxresY.awx
 * TITLE_Right_resXxresY.awx
+
+Example: GHG_Smithsonian_7680x2160.mp4 
 
 Beauty Pieces
 -------------
@@ -12,6 +13,11 @@ Beauty Pieces
 * TITLE_Main_resXxresY.awx
 * TITLE_Left_resXxresY.awx
 * TITLE_Right_resXxresY.awx
+
+EXAMPLE: 
+
+* OceanFlows_Main_60fps_7680x2160px.mp4
+* DYAMOND_h265_7680x2160px.mp4
 
 Dashboards
 -------------
