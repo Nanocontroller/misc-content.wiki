@@ -3,6 +3,8 @@
 ## Common elements:
 
 1. Climate Vital Signs [3360 x 520 px]
+https://svs.gsfc.nasa.gov/webapps/widgets/new-eic-header/?stagedurations=%5B30,30,30,30%5D
+
 https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_cvs/?filter=arctic_sea_ice_minimum_extent&show_title=false
 
 ___
