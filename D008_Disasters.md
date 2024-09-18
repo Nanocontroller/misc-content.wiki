@@ -17,6 +17,9 @@ https://firms2.modaps.eosdis.nasa.gov/map2/#t:tsd-daily;d:7days;l:fires_all,coun
 http://IP/webapps/widgets/disasters-dashboard/gdacs/index.html
 * Main Center MC_S1_03 [Earthquakes] url
 https://earthquake.usgs.gov/earthquakes/map/?extent=-62.34961,-151.875&extent=61.93895,151.875&baseLayer=street&list=false
+
+https://earthquake.usgs.gov/earthquakes/map/?extent=-62.34961,-151.875&extent=61.93895,151.875&baseLayer=street&list=false
+
 * Main Center MC_S1_04 [Landslides] url
 http://IP/webpapps/widgets/disasters-dashboard/landslides/index.html
 
