@@ -5,6 +5,14 @@ Common elements:
 1 Timer - Clock https://svs.gsfc.nasa.gov/prepub/abg/eic_aq_header/date-time.html?s=97
 
 
+## new urls
+Global FIRMS, https://firms2.modaps.eosdis.nasa.gov/map2/#t:tsd-daily;d:7days;l:fires_all,countries,volcanoes,earth;v:kiosk;@0.0,0.0,3.0z
+GDACS, http://<IP>/webpages/widgets/disasters-dashboard/gdacs/index.html
+Earthquakes, https://earthquake.usgs.gov/earthquakes/map/?extent=-62.34961,-151.875&extent=61.93895,151.875&baseLayer=street&list=false
+Landslides, http://<IP>/webpages/widgets/disasters-dashboard/landslides/index.html
+US/Canada FIRMS, https://firms2.modaps.eosdis.nasa.gov/usfs/map2/#d:24hrs;l:fires_all,active-ca,active-usa,fire-perimeter,countries,volcanoes,earth;v:kiosk;@-100.0,40.0,4.0z
+NOAA Water, http://<IP>/webpages/widgets/disasters-dashboard/water/index.html
+
 ## Stage1 [Current Global Disaster Monitoring]
 
 Mask: D008_MP_Mask_01.png
