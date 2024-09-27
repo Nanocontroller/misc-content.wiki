@@ -1,3 +1,10 @@
+start "" "C:\Program Files\obs-studio\bin\64bit\obs64.exe" --startrecording
+timeout /t 1380 /nobreak
+taskkill /IM "obs64.exe" /F
+
+================
+
+
 1. Header needs some spacing
 2. Earth Now stage two, the third item on the world view stays a millisecond too long
 3. Atmospheric rivers visualization # Atmospheric rivers [REVIEW, looks jittery] (H264 30fps)
