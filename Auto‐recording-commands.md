@@ -1,0 +1,1 @@
+--startrecording --minimize-to-tray --profile "EIC_daily_recording_profile" --scene "EIC_recording_scene" --record-time 180
