@@ -44,4 +44,6 @@ Recorded video of the entire loop should be **Total time: 28 minutes and 19 seco
 | D008_DIS_3STAGES          | Play to End   | 00:01:30  |
 | VIS_ISS_atNight_A         | Play to End   | 00:01:48  |
 | Logos                     | Play to End   | 00:00:30  |
-**Total time: 28 minutes and 19 seconds**
+**Total time: 28 minutes and 47 seconds**
+
+
