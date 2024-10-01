@@ -11,7 +11,13 @@
 
 
 # Schedule Data playback at the hyperwall
-| EIC Full DECK | 
+
+| Task | Time | Notes |
+| EIC Full DECK Logos |  7:45- 7:59:50 AM | 
+| EIC Full DECK Logos |  7:59:50 AM - 8:30:00 AM | FOR RECORDING With head and tail logos in the video, for easier looping | 
+| EIC full deck No logos | 8:30:00 AM - 10:00:00 PM | For public viewing |
+
+Recorded video of the entire loop should be **Total time: 28 minutes and 19 seconds**
 
 
 
