@@ -1,22 +1,22 @@
 # task schedule for system application launch
 
-| Task | Time | Frequency |  Notes |
-| ---- | ----- | ----- | ------ |
-| Exit Moxie Player | 2:30 AM | every day | | 
-| Data Updates | 3 AM | every day | | 
-| EIC Restart System | 7:30 AM | everyday | | 
-| Moxie Player | 7:45 AM | everyday | |
-| OBS Data capture for back up | 8 - 8:30 AM | every day  | | 
+| Time       | Task                         | Frequency  | Notes |
+|------------|------------------------------|------------|-------|
+| 2:30 AM    | Exit Moxie Player             | every day  |       |
+| 3:00 AM    | Data Updates                  | every day  |       |
+| 7:30 AM    | EIC Restart System            | every day  |       |
+| 7:45 AM    | Moxie Player                  | every day  |       |
+| 8 - 8:30 AM| OBS Data capture for back up  | every day  |       |
 
-
+---
 
 # Schedule Data playback at the hyperwall
 
-| Task | Time | Notes |
-| ---- | ----- | ----- |
-| EIC Full DECK Logos |  7:45- 7:59:50 AM | preload the content and have the player ready with data distributed to the player |
-| EIC Full DECK Logos |  7:59:50 AM - 8:30:00 AM | FOR RECORDING With head and tail logos in the video, for easier looping | 
-| EIC full deck No logos | 8:30:00 AM - 10:00:00 PM | For public viewing |
+| Time                        | Task                    | Notes                                                                                   |
+|-----------------------------|-------------------------|-----------------------------------------------------------------------------------------|
+| 7:45 - 7:59:50 AM            | EIC Full DECK Logos    | Preload the content and have the player ready with data distributed to the player       |
+| 7:59:50 AM - 8:30:00 AM      | EIC Full DECK Logos     | For recording, with head and tail logos in the video, for easier looping               |
+| 8:30:00 AM - 10:00:00 PM     | EIC Full Deck No Logos  | For public viewing                                                                     |
 
 Recorded video of the entire loop should be **Total time: 28 minutes and 19 seconds**
 
