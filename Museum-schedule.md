@@ -39,9 +39,9 @@ Recorded video of the entire loop should be **Total time: 28 minutes and 19 seco
 | VIS_DYAMOND_A             | Play to End   | 00:01:19  |
 | D005_CSS_S1               | Play to End   | 00:01:38  |
 | VIS_blackMarbleLights_A   | Play to End   | 00:00:43  |
-| D009_FIRES_2_STAGES       | Play to End   | 00:02:00  |
-| VIS_Fires_A               | Play to End   | 00:01:19  |
-| D008_DIS_3STAGES          | Play to End   | 00:01:48  |
-| VIS_ISS_atNight_A         | Play to End   | 00:00:30  |
-
+| D009_FIRES_2_STAGES       | Play to End   | 00:01:00  |
+| VIS_Fires_A               | Play to End   | 00:01:17  |
+| D008_DIS_3STAGES          | Play to End   | 00:01:30  |
+| VIS_ISS_atNight_A         | Play to End   | 00:01:48  |
+| Logos                     | Play to End   | 00:00:30  |
 **Total time: 28 minutes and 19 seconds**
