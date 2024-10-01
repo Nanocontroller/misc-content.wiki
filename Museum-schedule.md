@@ -14,9 +14,9 @@
 
 | Time                        | Task                    | Notes                                                                                   |
 |-----------------------------|-------------------------|-----------------------------------------------------------------------------------------|
-| 7:45 - 7:59:50 AM            | EIC Full DECK Logos    | Preload the content and have the player ready with data distributed to the player       |
-| 7:59:50 AM - 8:30:00 AM      | EIC Full DECK Logos     | For recording, with head and tail logos in the video, for easier looping               |
-| 8:30:00 AM - 10:00:00 PM     | EIC Full Deck No Logos  | For public viewing                                                                     |
+| 7:45 - 7:59:50 AM            | Playback EIC Full DECK Logos    | Preload the content and have the player ready with data distributed to the player       |
+| 7:59:50 AM - 8:30:00 AM      | Playback EIC Full DECK Logos     | For recording, with head and tail logos in the video, for easier looping               |
+| 8:30:00 AM - 10:00:00 PM     | Playback EIC Full Deck No Logos  | For public viewing                                                                     |
 
 Recorded video of the entire loop should be **Total time: 28 minutes and 19 seconds**
 
