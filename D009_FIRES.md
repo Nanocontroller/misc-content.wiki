@@ -10,6 +10,9 @@ https://sos-explorer-s3.s3.amazonaws.com/rt-animations/smoke.mp4
 Daily Experimental Fire Weather
 https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005315/FWI_forecast_latest.png
 
+![D009_FIRES_2_STAGES_D002_stage2_Mask_3849x2160px](https://github.com/user-attachments/assets/46a299ea-70ae                                                                                                                                                                                                                                                    -4d91-9cf7-6a62450e36db)
+![D009_FIRES_2_STAGES](https://github.com/user-attachments/assets/cfe431a8-012d-4e4b-84f5-7503a37cfc5b)
+
 
 
 ---
