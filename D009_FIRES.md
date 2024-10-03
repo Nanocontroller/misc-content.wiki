@@ -11,6 +11,8 @@ Daily Experimental Fire Weather
 https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005315/FWI_forecast_latest.png
 
 
+
+---
 ## Stage 2
 
 Worldview VIIRS fires
@@ -22,3 +24,9 @@ https://firms2.modaps.eosdis.nasa.gov/usfs/map2/#d:24hrs;v:kiosk;@-100.0,40.0,4.
 
 Red Flags and Fire Weather for US
 https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:2024-08-07..2024-08-08;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z
+
+
+How about the below? I did not see any comment
+Wildland Fires Stage 2:
+Bottom right asset captioned “Red flag warnings and Fire Weather Watches” has the incorrect asset. It should show this (as it is on the spreadsheet): [https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:24hrs;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z](https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:2024-08-07..2024-08-08;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z)
+
