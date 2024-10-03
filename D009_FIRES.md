@@ -33,5 +33,4 @@ How about the below? I did not see any comment
 Wildland Fires Stage 2:
 Bottom right asset captioned “Red flag warnings and Fire Weather Watches” has the incorrect asset. It should show this (as it is on the spreadsheet): [https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:24hrs;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z](https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:2024-08-07..2024-08-08;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z)
 
-![D009_FIRES_2_STAGES_D002_stage2_Mask_3849x2160px](https://github.com/user-attachments/assets/46a299ea-70ae                                                                                                                                                                                                                                                    -4d91-9cf7-6a62450e36db)
-
+![D009_FIRES_2_STAGES](https://github.com/user-attachments/assets/34a3c28e-d093-494d-82d3-cd5a887baa7d)
