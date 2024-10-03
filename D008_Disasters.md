@@ -6,6 +6,8 @@ Common elements:
 
 ## Stage1 [Current Global Disaster Monitoring]
 
+![D008_DIS_3STAGE_1](https://github.com/user-attachments/assets/d05fdc33-40bb-4f40-ac45-46e2d1ba986a)
+
 Mask: D008_MP_Mask_01.png
 
 * Main Left ML_S14 [NRT SST]
@@ -30,6 +32,9 @@ http://IP/webpapps/widgets/disasters-dashboard/landslides/index.html
 
 ## Stage 2  [Current US view]
 
+![D008_DIS_3STAGE_2](https://github.com/user-attachments/assets/5740702e-bf5f-41a6-93fe-228046bbe82f)
+
+
 * Main Left ML_S14 [NRT SST]
 
 * Main Center MC_S2_01 [FIRMS US & Canada] custom url
@@ -50,6 +55,9 @@ http://IP/webpages/widgets/disasters-dashboard/water/index.html
 ---
 
 ## Stage 3  [Global Modeling Assimilation Office]
+
+![D008_DIS_3STAGE_3](https://github.com/user-attachments/assets/5bee427a-1f50-4563-85a7-7047adfbce1d)
+
 
 * Main Left ML_S14 [NRT SST]
 
