@@ -7,6 +7,8 @@ https://svs.gsfc.nasa.gov/prepub/abg/eic_aq_header/date-time.html?s=120
 
 --------
 
+## Air quality meter (270 px x 270px)
+http://svs.gsfc.nasa.gov/webapps/eic-header/date-time.html?meter=true
 
 
 --------
