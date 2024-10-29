@@ -17,3 +17,12 @@ https://www.youtube.com/watch?app=desktop&v=5S0p8LsRwuc
 
 https://nasa-external-ocomm.app.box.com/s/qq1kehcl8e19rw80lvbf66v3z7yfm30y
 
+---
+
+## Fire video HQ
+
+https://svs.gsfc.nasa.gov/14606
+
+
+
+
