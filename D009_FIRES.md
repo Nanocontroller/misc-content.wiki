@@ -1,4 +1,4 @@
-WorldView CIIRS fires
+WorldView VIIRS fires
 https://worldview.earthdata.nasa.gov/?v=-180,-87.5,180,92.5&df=true&kiosk=true&eic=si&l=Coastlines_15m,VIIRS_SNPP_Thermal_Anomalies_375m_Day,VIIRS_SNPP_CorrectedReflectance_TrueColor&lg=true&t=2023-10-30-T16%3A00%3A00Z
 
 FIRMS Global
