@@ -26,6 +26,7 @@ FIRMS US & Canada
 https://firms2.modaps.eosdis.nasa.gov/usfs/map2/#d:24hrs;v:kiosk;@-100.0,40.0,4.0z
 
 Red Flags and Fire Weather for US
-[https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:24hrs;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z](https://firms.modaps.eosdis.nasa.gov/usfs/map/#m:advanced;d:2024-08-07..2024-08-08;l:noaa-fire-watch,noaa-red-flag,countries,earth;v:kiosk;@-100.0,40.0,4.0z)
+
+https://firms.modaps.eosdis.nasa.gov/usfs/map2/#m:experimental;d:24hrs,24hrs;l:outlooks_forecast,countries,noaa20_snow=pal-blue_5,earth;v:kiosk;@-100.0,40.0,4.4z
 
 ![D009_FIRES_2_STAGES](https://github.com/user-attachments/assets/34a3c28e-d093-494d-82d3-cd5a887baa7d)
