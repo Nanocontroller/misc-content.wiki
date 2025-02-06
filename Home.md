@@ -29,6 +29,8 @@ link
 --------
 ## Stage 01
 
+![M_D002_stage1_Mask_SO_en_EN](https://github.com/user-attachments/assets/f4525f26-1572-47dc-ac3c-36b137a1b1af)
+
 0. Mask [Mask: .png]
 1. True color imagery from Terra satellite: 
 https://worldview.earthdata.nasa.gov/?v=-181.74360912131363,-98.53068072538338,182.80846643543055,106.52986177528524&df=true&kiosk=true&eic=si&l=OrbitTracks_Terra_Descending(opacity=0.9),Coastlines_15m,MODIS_Terra_CorrectedReflectance_TrueColor&lg=false&t=2023-06-11-T16%3A00%3A00Z
@@ -46,6 +48,9 @@ https://worldview.earthdata.nasa.gov/?v=-218.05641352247375,-98.53068072538338,1
 ---
 
 ## Stage 02
+
+![M_D002_stage2_Mask_SO_en_EN](https://github.com/user-attachments/assets/12f0d7ee-77df-4047-becb-85a49a8282f7)
+
 0. Mask [Mask: D003_CVS_MP_Mask_02.png]
 
 2. Sea surface temperature
@@ -69,6 +74,9 @@ https://worldview.earthdata.nasa.gov/?v=-205.72171420740915,-98.53068072538338,2
 ----
 
 ## S3 
+
+![M_D002_stage3_Mask_Mod_We_en_EN](https://github.com/user-attachments/assets/bad4be06-ff36-4cac-8465-4655aad8caf0)
+
 0. Mask [Mask: D003_CVS_MP_Mask_03.png]
 
 1. Near Surface temperature
@@ -86,6 +94,8 @@ MC04_stage3_GMAO_relative_humidity_2048x1024_en.mp4
 ----
 
 ## S4 
+
+![M_D002_stage4_Mask_Mod_AQ_en_EN](https://github.com/user-attachments/assets/d8bde8cd-41d3-4c1c-b821-fdc38c296587)
 
 0. Mask [Mask: D003_CVS_MP_Mask_03.png]
 
