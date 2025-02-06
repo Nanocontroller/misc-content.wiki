@@ -100,7 +100,8 @@ https://eyes.nasa.gov/apps/earth/#/spacecraft?vitalsign=satellites&spacecraft=sc
 ## S3 
 
 Mask:
-* D007_AQ_MP_Mask_03.png
+![M_D007_stage1_Mask_aq_EN](https://github.com/user-attachments/assets/2206c6ca-e8e6-426c-8a0b-5833fbf871d4)
+
 
 * Green Bean Leaves: ML_stage3_CILAB_leaves_3840x2160_aq.png
 
