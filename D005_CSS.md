@@ -1,4 +1,4 @@
-# Dashboard Greenhouse Gases
+# Dashboard Carbon Sources and Sinks
 
 ## Common elements:
 ![M_D005_stages_Mask_css_EN](https://github.com/user-attachments/assets/8bbc5f8f-2966-4ba1-9ef3-551b2bf213ac)
