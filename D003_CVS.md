@@ -10,6 +10,10 @@ https://svs.gsfc.nasa.gov/prepub/abg/eic_dlbotdir/eic-update/eic_cvs/?filter=arc
 ___
 ## Stage 1
 
+## HQ 
+![M_D003_stage1_Mask_cvs_EN](https://github.com/user-attachments/assets/5b8a9d74-8ba6-4132-bb6a-99c77a8586b0)
+
+
 * Mask: D003_CVS_MP_Mask_01.png
 * OCO2 and Keeling Curve comparison: [ML_stage1_SVS5119_keeling_curve_1920x1080_cvs.mp4](https://svs.gsfc.nasa.gov/5119)
 * **Global Temperature Anomalies from 1880 to 2022** [MC_stage1_SVS5060_global_temperature_anomaly_1920x1080_cvs.mp4](https://svs.gsfc.nasa.gov/prepub/mark/EIC/GISTEMP_2022.mp4)
@@ -18,6 +22,8 @@ ___
 ---
 
 ## Stage 2
+![M_D003_stage2_Mask_cvs_EN](https://github.com/user-attachments/assets/c1a6e569-003b-43d6-b013-a32a004e5a1d)
+
 
 * Mask: D003_CVS_MP_Mask_01.png
 * AITS with Keeling Curve [ML_stage2_SVS5024_AIRSCO2_keeling_curve_1920x1080_cvs.mp4](https://svsdev.gsfc.nasa.gov/prepub/eleni/EIC/AIRSCO2_Keeling/AIRSCO2_KeelingCurve_1080p30.mp4)
