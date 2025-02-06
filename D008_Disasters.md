@@ -8,6 +8,10 @@ Common elements:
 
 ![D008_DIS_3STAGE_1](https://github.com/user-attachments/assets/d05fdc33-40bb-4f40-ac45-46e2d1ba986a)
 
+---
+
+![M_D008_stage1_Mask_dis_EN](https://github.com/user-attachments/assets/3afb084e-0822-474f-a2df-c71a5b2d3ac0)
+
 Mask: D008_MP_Mask_01.png
 
 * Main Left ML_S14 [NRT SST]
@@ -32,7 +36,7 @@ http://IP/webpapps/widgets/disasters-dashboard/landslides/index.html
 
 ## Stage 2  [Current US view]
 
-![D008_DIS_3STAGE_2](https://github.com/user-attachments/assets/5740702e-bf5f-41a6-93fe-228046bbe82f)
+![M_D008_stage2_Mask_dis_EN](https://github.com/user-attachments/assets/179f144c-4bf5-4be9-b829-a59548caae9b)
 
 
 * Main Left ML_S14 [NRT SST]
@@ -56,7 +60,8 @@ http://IP/webpages/widgets/disasters-dashboard/water/index.html
 
 ## Stage 3  [Global Modeling Assimilation Office]
 
-![D008_DIS_3STAGE_3](https://github.com/user-attachments/assets/5bee427a-1f50-4563-85a7-7047adfbce1d)
+![M_D008_stage3_Mask_dis_EN](https://github.com/user-attachments/assets/560c8f07-263a-4b06-944f-014001070ac7)
+
 
 
 * Main Left ML_S14 [NRT SST]
