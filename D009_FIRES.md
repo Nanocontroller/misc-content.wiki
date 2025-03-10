@@ -30,3 +30,14 @@ Red Flags and Fire Weather for US
 https://firms.modaps.eosdis.nasa.gov/usfs/map2/#m:experimental;d:24hrs,24hrs;l:outlooks_forecast,countries,noaa20_snow=pal-blue_5,earth;v:kiosk;@-100.0,40.0,4.4z
 
 ![D009_FIRES_2_STAGES](https://github.com/user-attachments/assets/34a3c28e-d093-494d-82d3-cd5a887baa7d)
+
+
+---
+
+# Stage 3
+
+![D009_FIRES_MP_Mask_03_legend_EN](https://github.com/user-attachments/assets/130df1d5-02a2-4df8-a5c2-66465b053876)
+
+<img width="1373" alt="Screenshot 2025-03-06 at 3 53 41 PM" src="https://github.com/user-attachments/assets/35eaa9aa-a262-4c78-9142-b5abb65843f1" />
+
+
